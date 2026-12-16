@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Runtime data, logs, and large model weights (stored in ~/.eyereader/)
+*.onnx
+*.task
+*.bin
+*.npz
+*.log
+ocr_debug.png
+running.lock
+.eyereader/

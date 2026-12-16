@@ -1,0 +1,12 @@
+numpy>=1.26
+scipy>=1.11
+opencv-python>=4.9
+mediapipe>=0.10.14
+onnxruntime>=1.18
+pyobjc-core>=10.0
+pyobjc-framework-Cocoa>=10.0
+pyobjc-framework-Quartz>=10.0
+pyobjc-framework-Vision>=10.0
+pyobjc-framework-ApplicationServices>=10.0
+sounddevice>=0.4.6
+kokoro-onnx>=0.3.9

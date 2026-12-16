@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eyereader"
+version = "20.1.0"
+description = "TTS Highlight Eye Tracker for macOS (not good enough yet to be reliable): webcam gaze tracking, live text highlighting, Apple Vision OCR / Accessibility extraction, and Kokoro neural TTS."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+keywords = [
+    "eye-tracking",
+    "gaze-tracking",
+    "text-to-speech",
+    "tts",
+    "macos",
+    "accessibility",
+    "ocr",
+    "mediapipe",
+    "onnx",
+    "kokoro-tts",
+    "screen-reader",
+    "computer-vision",
+]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "opencv-python>=4.9",
+    "mediapipe>=0.10.14",
+    "onnxruntime>=1.18",
+    "pyobjc-core>=10.0; sys_platform == 'darwin'",
+    "pyobjc-framework-Cocoa>=10.0; sys_platform == 'darwin'",
+    "pyobjc-framework-Quartz>=10.0; sys_platform == 'darwin'",
+    "pyobjc-framework-Vision>=10.0; sys_platform == 'darwin'",
+    "pyobjc-framework-ApplicationServices>=10.0; sys_platform == 'darwin'",
+    "sounddevice>=0.4.6",
+    "kokoro-onnx>=0.3.9",
+]
+
+[project.scripts]
+eyereader = "eyereader.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["eyereader*"]
